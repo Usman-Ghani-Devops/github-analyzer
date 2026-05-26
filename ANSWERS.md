@@ -23,4 +23,4 @@ I modified the repository analysis logic manually to better handle empty reposit
 ## 5. Honest gap
 The UI is basic and not fully responsive.
 
-With another day,I would improve mobile responsiveness and add charts.
+With another day,I would improve mobile responsiveness and add charts.git
